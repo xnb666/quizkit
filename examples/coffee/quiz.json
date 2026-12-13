@@ -1,0 +1,139 @@
+{
+  "id": "coffee",
+  "title": "你是哪种咖啡？",
+  "subtitle": "8 道题，测出你的咖啡人格",
+  "intro": "有人像美式一样直接，有人像拿铁一样温柔。凭直觉作答，不用想太久。",
+  "disclaimer": "娱乐测试 · 不构成任何心理诊断",
+  "theme": { "bg": "#1a1410", "card": "#241c16", "fg": "#f4ece2", "accent": "#d49a5a" },
+  "share": { "footer": "扫码或搜索「你是哪种咖啡」来测测看" },
+  "dimensions": [
+    { "key": "americano", "name": "美式", "color": "#c9853f" },
+    { "key": "latte", "name": "拿铁", "color": "#e3c39d" },
+    { "key": "espresso", "name": "浓缩", "color": "#8a4b2a" },
+    { "key": "coldbrew", "name": "冷萃", "color": "#7fa7b8" }
+  ],
+  "questions": [
+    {
+      "title": "周末早晨",
+      "text": "难得的周末早上，你最可能在做什么？",
+      "options": [
+        { "text": "按计划起床，把一周没做完的事处理掉", "scores": { "americano": 2 } },
+        { "text": "约朋友吃早午餐，聊一上午", "scores": { "latte": 2 } },
+        { "text": "早早出门，去做一件一直想做的事", "scores": { "espresso": 2 } },
+        { "text": "睡到自然醒，慢慢决定今天要干嘛", "scores": { "coldbrew": 2 } }
+      ]
+    },
+    {
+      "title": "群聊",
+      "text": "朋友在群里发了一个很长的吐槽，你会？",
+      "options": [
+        { "text": "直接给出解决方案", "scores": { "americano": 2, "espresso": 1 } },
+        { "text": "先安慰，再问要不要出来见面", "scores": { "latte": 2 } },
+        { "text": "替他骂回去", "scores": { "espresso": 2 } },
+        { "text": "看完了，过一会儿私聊他", "scores": { "coldbrew": 2, "latte": 1 } }
+      ]
+    },
+    {
+      "title": "做决定",
+      "text": "面对一个重要选择，你通常会？",
+      "options": [
+        { "text": "列出利弊，选更合理的那个", "scores": { "americano": 2 } },
+        { "text": "问问身边人的意见", "scores": { "latte": 2 } },
+        { "text": "相信第一反应，马上决定", "scores": { "espresso": 2 } },
+        { "text": "先放一放，等想清楚再说", "scores": { "coldbrew": 2 } }
+      ]
+    },
+    {
+      "title": "旅行",
+      "text": "你理想中的旅行是？",
+      "options": [
+        { "text": "提前做好攻略，效率拉满", "scores": { "americano": 2 } },
+        { "text": "和喜欢的人一起，去哪都行", "scores": { "latte": 2 } },
+        { "text": "一场说走就走的冒险", "scores": { "espresso": 2 } },
+        { "text": "找个安静的小镇住上一周", "scores": { "coldbrew": 2 } }
+      ]
+    },
+    {
+      "title": "压力",
+      "text": "最近事情特别多，你的状态更像？",
+      "options": [
+        { "text": "一件件排好，按顺序解决", "scores": { "americano": 2 } },
+        { "text": "找人倾诉一下就好多了", "scores": { "latte": 2 } },
+        { "text": "越忙越兴奋，干就完了", "scores": { "espresso": 2 } },
+        { "text": "表面淡定，其实在心里慢慢消化", "scores": { "coldbrew": 2 } }
+      ]
+    },
+    {
+      "title": "别人眼里的你",
+      "text": "朋友最常怎么形容你？",
+      "options": [
+        { "text": "靠谱", "scores": { "americano": 2 } },
+        { "text": "暖", "scores": { "latte": 2 } },
+        { "text": "有劲儿", "scores": { "espresso": 2 } },
+        { "text": "神秘", "scores": { "coldbrew": 2 } }
+      ]
+    },
+    {
+      "title": "深夜",
+      "text": "晚上 12 点，你还没睡，多半是因为？",
+      "options": [
+        { "text": "明天的事还没准备完", "scores": { "americano": 2 } },
+        { "text": "在和朋友聊天", "scores": { "latte": 2 } },
+        { "text": "突然有了新点子，停不下来", "scores": { "espresso": 2 } },
+        { "text": "享受一个人的安静", "scores": { "coldbrew": 2 } }
+      ]
+    },
+    {
+      "title": "最后一题",
+      "text": "如果只能选一句话当座右铭？",
+      "options": [
+        { "text": "少说多做", "scores": { "americano": 2 } },
+        { "text": "温柔待人，也温柔待己", "scores": { "latte": 2 } },
+        { "text": "人生苦短，全力以赴", "scores": { "espresso": 2 } },
+        { "text": "慢慢来，比较快", "scores": { "coldbrew": 2 } }
+      ]
+    }
+  ],
+  "results": {
+    "americano": {
+      "title": "美式",
+      "subtitle": "清醒、直接、不加糖",
+      "keywords": ["靠谱", "理性", "高效"],
+      "desc": "你不喜欢绕弯子，做事讲效率，说话讲重点。很多人第一次觉得你有点冷，但熟了以后就会发现，你是那个关键时刻最靠得住的人。",
+      "quote": "不加糖也很好喝，只是需要懂的人。",
+      "strengths": ["做事有条理，执行力强", "情绪稳定，遇事不慌"],
+      "weaknesses": ["有时太直接，容易让人觉得不近人情", "习惯一个人扛，不太会示弱"],
+      "advice": ["偶尔给自己加一点糖，休息不是浪费时间"]
+    },
+    "latte": {
+      "title": "拿铁",
+      "subtitle": "温柔、包容、让人安心",
+      "keywords": ["温暖", "共情", "好相处"],
+      "desc": "你很会照顾别人的感受，身边的人都愿意找你聊天。你的温柔不是软弱，而是一种很难得的能力。",
+      "quote": "你是很多人一天里最舒服的那一口。",
+      "strengths": ["共情力强，朋友缘好", "能让团队气氛变得轻松"],
+      "weaknesses": ["容易为了别人委屈自己", "不太会拒绝"],
+      "advice": ["照顾别人的同时，也记得问问自己想要什么"]
+    },
+    "espresso": {
+      "title": "浓缩",
+      "subtitle": "热烈、果断、能量满格",
+      "keywords": ["行动派", "敢冲", "有感染力"],
+      "desc": "你想到就做，喜欢挑战，也不怕失败。你身上有一种很强的能量，能带着身边的人一起往前冲。",
+      "quote": "一小杯，就够提神一整天。",
+      "strengths": ["决策快，行动力强", "有勇气尝试新事物"],
+      "weaknesses": ["容易急躁，耐心不足", "有时冲太快，忘了看路"],
+      "advice": ["重要的事情，给自己留 10 分钟冷静期"]
+    },
+    "coldbrew": {
+      "title": "冷萃",
+      "subtitle": "安静、深沉、后劲很足",
+      "keywords": ["独立", "细腻", "慢热"],
+      "desc": "你不爱热闹，但内心世界很丰富。你习惯慢慢想、慢慢来，一旦认定了一件事或一个人，就会很长久。",
+      "quote": "要等很久才萃得出来，所以格外有味道。",
+      "strengths": ["思考深入，有自己的判断", "专注，能沉下心做事"],
+      "weaknesses": ["慢热，不容易被了解", "有时想太多，迟迟不行动"],
+      "advice": ["试着多说一点心里话，懂你的人会比你想的多"]
+    }
+  }
+}
