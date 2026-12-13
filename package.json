@@ -1,0 +1,17 @@
+{
+  "name": "quizkit",
+  "version": "0.1.0",
+  "description": "用一个 JSON 配置文件生成单文件、可离线、可分享的性格测试网页 / Build self-contained personality quiz pages from one JSON file",
+  "bin": { "quizkit": "bin/quizkit.js" },
+  "main": "src/build.js",
+  "files": ["bin", "src", "examples"],
+  "scripts": {
+    "test": "node --test test/quizkit.test.js",
+    "example": "node bin/quizkit.js build examples/coffee/quiz.json"
+  },
+  "keywords": ["quiz", "personality-test", "static-site", "心理测试", "性格测试", "h5"],
+  "author": "xnb666",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "repository": { "type": "git", "url": "https://github.com/xnb666/quizkit.git" }
+}
